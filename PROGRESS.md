@@ -4,9 +4,9 @@ Plan: [AI-Developer-42-Day-Plan.md](AI-Developer-42-Day-Plan.md)
 
 ## Resume here
 
-**Current day:** 1
-**Next step:** Run the Iris build in Colab, do the experiments, then answer the end-of-day check.
-**Last updated:** 2026-12-03
+**Current day:** 1 (Day 2 learn notes already written)
+**Next step:** Run the Iris build in Colab and answer the Day 1 check, then run Day 2's gradient_descent.py.
+**Last updated:** 2026-12-04
 
 To resume, tell Claude: "Resume from PROGRESS.md".
 
@@ -27,7 +27,12 @@ To resume, tell Claude: "Resume from PROGRESS.md".
 - [ ] End-of-day check answered
 - Surprised me:
 
-### Day 2: Regression, loss functions, gradient descent [ ]
+### Day 2: Regression, loss functions, gradient descent [~]
+- [x] Learn: regression, loss, gradient descent ([notes](Day-2/01-regression-loss-gradient-descent.md))
+- [ ] Build: run [gradient_descent.py](Day-2/gradient_descent.py) and do the experiments
+- [ ] End-of-day check answered
+- Surprised me:
+
 ### Day 3: Neural networks, backprop, MNIST in PyTorch [ ]
 ### Day 4: Embeddings, cosine similarity [ ]
 ### Day 5: Tokenization [ ]
@@ -90,3 +95,4 @@ To resume, tell Claude: "Resume from PROGRESS.md".
 |---|---|---|
 | 2026-12-03 | 1 | Covered AI/ML/DL/GenAI and the three learning types. Saved notes in Day-1/. |
 | 2026-12-03 | 1 | Wrote up train/validation/test and overfitting. All Day 1 learn items done. |
+| 2026-12-04 | 2 | Wrote Day 2 notes (regression, loss, gradient descent) and gradient_descent.py. Day 1 build still pending. |
