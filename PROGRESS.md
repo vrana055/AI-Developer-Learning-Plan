@@ -5,7 +5,7 @@ Plan: [AI-Developer-42-Day-Plan.md](AI-Developer-42-Day-Plan.md)
 ## Resume here
 
 **Current day:** 1
-**Next step:** Write up train/validation/test + overfitting, then run the Iris build in Colab.
+**Next step:** Run the Iris build in Colab, do the experiments, then answer the end-of-day check.
 **Last updated:** 2026-12-03
 
 To resume, tell Claude: "Resume from PROGRESS.md".
@@ -21,7 +21,7 @@ To resume, tell Claude: "Resume from PROGRESS.md".
 ### Day 1: AI/ML/DL/GenAI, learning types, Iris classifier [~]
 - [x] Learn: AI vs ML vs DL vs GenAI ([notes](Day-1/01-ai-ml-dl-genai.md))
 - [x] Learn: supervised vs unsupervised vs reinforcement ([notes](Day-1/02-supervised-unsupervised-reinforcement.md))
-- [ ] Learn: train/validation/test, overfitting
+- [x] Learn: train/validation/test, overfitting ([notes](Day-1/04-train-val-test-overfitting.md))
 - [ ] Build: run [iris_classifier.py](Day-1/iris_classifier.py) in Colab
 - [ ] Build: experiments (n_neighbors 1/15/50, test_size 0.5, other models, confusion matrix)
 - [ ] End-of-day check answered
@@ -89,3 +89,4 @@ To resume, tell Claude: "Resume from PROGRESS.md".
 | Date | Day | What happened |
 |---|---|---|
 | 2026-12-03 | 1 | Covered AI/ML/DL/GenAI and the three learning types. Saved notes in Day-1/. |
+| 2026-12-03 | 1 | Wrote up train/validation/test and overfitting. All Day 1 learn items done. |

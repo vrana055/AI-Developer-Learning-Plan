@@ -6,14 +6,16 @@
 
 - [01-ai-ml-dl-genai.md](01-ai-ml-dl-genai.md): how the terms nest, with examples
 - [02-supervised-unsupervised-reinforcement.md](02-supervised-unsupervised-reinforcement.md): the three learning types
+- [04-train-val-test-overfitting.md](04-train-val-test-overfitting.md): data splits, overfitting, underfitting
 - [03-diagrams.md](03-diagrams.md): Mermaid diagrams summarizing everything above
 - [iris_classifier.py](iris_classifier.py): the Colab build (Iris + KNN)
+- [overfitting_demo.py](overfitting_demo.py): draws underfit vs good fit vs overfit ([overfitting_demo.png](overfitting_demo.png))
 
 ## Learn (about 45 min)
 
 1. How AI, ML, DL and GenAI nest
 2. Supervised vs unsupervised vs reinforcement learning
-3. Train/validation/test splits and overfitting (not yet written up)
+3. Train/validation/test splits and overfitting
 
 Suggested sources: Google's *Machine Learning Crash Course* intro modules, or StatQuest's "Machine Learning Fundamentals" videos.
 
